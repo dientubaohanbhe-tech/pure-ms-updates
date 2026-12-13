@@ -1,10 +1,10 @@
 {
- "version": "0.9.2",
- "bundle": "pure-ms-0.9.2.tar.xz",
- "sha256": "f7d1dd7d6c77d713221b49ff628e5ce9da2be83c72214f1d0b9077e6f213b813",
- "size": 49476,
+ "version": "0.9.3",
+ "bundle": "pure-ms-0.9.3.tar.xz",
+ "sha256": "0733843ea5302f09e70a52b0b6cc6d59d6840965419b1c80ffcda412499756ee",
+ "size": 53552,
  "date": "2026-12-13",
- "notes_vi": "Thêm tính năng Khôi phục bản gốc",
- "notes_en": "Added factory restore",
+ "notes_vi": "Chọn bo mạch gắn thêm (Boss DAC, DigiOne, Ian Canada I2S) và đổi đầu ra USB / bo mạch",
+ "notes_en": "Add-on board support (Boss DAC, DigiOne, Ian Canada I2S) and USB / board output switching",
  "has_install_sh": false
 }

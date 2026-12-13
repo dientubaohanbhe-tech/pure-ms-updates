@@ -1,10 +1,10 @@
 {
- "version": "0.9.3",
- "bundle": "pure-ms-0.9.3.tar.xz",
- "sha256": "0733843ea5302f09e70a52b0b6cc6d59d6840965419b1c80ffcda412499756ee",
- "size": 53552,
+ "version": "1.0.3",
+ "bundle": "pure-ms-1.0.3.tar.xz",
+ "sha256": "265825068dff74b925518bf83a6599f12ac397b0184fc7cebbfd3637621e981d",
+ "size": 56224,
  "date": "2026-12-13",
- "notes_vi": "Chọn bo mạch gắn thêm (Boss DAC, DigiOne, Ian Canada I2S) và đổi đầu ra USB / bo mạch",
- "notes_en": "Add-on board support (Boss DAC, DigiOne, Ian Canada I2S) and USB / board output switching",
+ "notes_vi": "Sửa lỗi MPD dừng sau khi đổi Bit-perfect hoặc đầu ra; hỗ trợ máy đời trước",
+ "notes_en": "Fix MPD stopping after Bit-perfect or output change; legacy unit support",
  "has_install_sh": false
 }

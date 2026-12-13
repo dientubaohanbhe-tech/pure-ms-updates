@@ -1,0 +1,10 @@
+{
+ "version": "0.9.1",
+ "bundle": "pure-ms-0.9.1.tar.xz",
+ "sha256": "22dd55aa6a432ffa363e898f57160de1fe745ff92b4273226a5190cb460d60f1",
+ "size": 47500,
+ "date": "2026-12-13",
+ "notes_vi": "Bản thử nghiệm hệ thống cập nhật tự động.",
+ "notes_en": "Test of the automatic update system.",
+ "has_install_sh": false
+}

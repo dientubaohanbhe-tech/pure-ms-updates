@@ -1,10 +1,10 @@
 {
- "version": "0.9.1",
- "bundle": "pure-ms-0.9.1.tar.xz",
- "sha256": "22dd55aa6a432ffa363e898f57160de1fe745ff92b4273226a5190cb460d60f1",
- "size": 47500,
+ "version": "0.9.2",
+ "bundle": "pure-ms-0.9.2.tar.xz",
+ "sha256": "f7d1dd7d6c77d713221b49ff628e5ce9da2be83c72214f1d0b9077e6f213b813",
+ "size": 49476,
  "date": "2026-12-13",
- "notes_vi": "Bản thử nghiệm hệ thống cập nhật tự động.",
- "notes_en": "Test of the automatic update system.",
+ "notes_vi": "Thêm tính năng Khôi phục bản gốc",
+ "notes_en": "Added factory restore",
  "has_install_sh": false
 }

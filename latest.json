@@ -1,10 +1,10 @@
 {
- "version": "1.0.3",
- "bundle": "pure-ms-1.0.3.tar.xz",
- "sha256": "265825068dff74b925518bf83a6599f12ac397b0184fc7cebbfd3637621e981d",
- "size": 56224,
- "date": "2026-12-13",
- "notes_vi": "Sửa lỗi MPD dừng sau khi đổi Bit-perfect hoặc đầu ra; hỗ trợ máy đời trước",
- "notes_en": "Fix MPD stopping after Bit-perfect or output change; legacy unit support",
+ "version": "1.0.4",
+ "bundle": "pure-ms-1.0.4.tar.xz",
+ "sha256": "0a83f42870ad18899d4cafc9ebf1fb16318e63a8397e0458f2cab7d3bf3ff372",
+ "size": 57420,
+ "date": "2026-12-25",
+ "notes_vi": "Sửa thư viện USB: rút ổ ra vẫn giữ thư viện, cắm lại quét nhanh. Thêm nút Quét lại trên trang Thư viện để dọn album của ổ không còn cắm.",
+ "notes_en": "USB library fix: unplugging keeps the library, replugging rescans quickly. New Rescan button on the Library page clears albums of drives no longer connected.",
  "has_install_sh": false
 }

@@ -1,10 +1,10 @@
 {
- "version": "1.0.4",
- "bundle": "pure-ms-1.0.4.tar.xz",
- "sha256": "0a83f42870ad18899d4cafc9ebf1fb16318e63a8397e0458f2cab7d3bf3ff372",
- "size": 57420,
+ "version": "1.0.5",
+ "bundle": "pure-ms-1.0.5.tar.xz",
+ "sha256": "135a16d1fe3a32f21fe7636ddfba75a18430d69c2f8cc50f450883dfd465136f",
+ "size": 58108,
  "date": "2026-12-25",
- "notes_vi": "Sửa thư viện USB: rút ổ ra vẫn giữ thư viện, cắm lại quét nhanh. Thêm nút Quét lại trên trang Thư viện để dọn album của ổ không còn cắm.",
- "notes_en": "USB library fix: unplugging keeps the library, replugging rescans quickly. New Rescan button on the Library page clears albums of drives no longer connected.",
- "has_install_sh": false
+ "notes_vi": "Tự sửa lỗi MPD không phát được do bản 1.0.1/1.0.2 (quyền file mpd.conf). Tự làm mới bản gốc cũ và chặn khôi phục về bản có lỗi.",
+ "notes_en": "Automatically fixes MPD not playing caused by 1.0.1/1.0.2 (mpd.conf permissions). Refreshes outdated factory copy and blocks restoring to faulty versions.",
+ "has_install_sh": true
 }
